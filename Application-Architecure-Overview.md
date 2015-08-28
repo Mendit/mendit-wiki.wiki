@@ -59,7 +59,7 @@ Resource Server performs the following set of functionalities::
 * User and Developer sign up
 * Bug reporting
 * User and Developer accounts details management
-* Any other tasks related to this CMS.
+* Any other tasks related to the CMS.
 
 A UI client connects to Resource Server via the HTTP protocol.
 
