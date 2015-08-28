@@ -1,7 +1,7 @@
 This application is a Single page application, developed to target Web-browsers, Mobile and Tablet devices.
 
 #### Basic data flow:
-![Basic Data Flow](https://github.com/Mendit/Mendit-wiki/resources/images/Mendit Architecure.png)
+![Basic Data Flow](https://github.com/Mendit/mendit-wiki/blob/master/resources/images/Mendit_Architecture.png)
 
 #### 1. Client side Logic
 
