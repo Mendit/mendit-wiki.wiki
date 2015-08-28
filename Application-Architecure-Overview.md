@@ -41,3 +41,13 @@ Redis cache provides in-memory information that servers can access to minimize d
 
 (Need to figure out some more usage of this as Development Progresses)
 
+#### 4. RabbitMQ Queue
+Messaging enables software applications to connect and scale. Applications can connect to each other, as components of a larger application, or to user devices and data. Messaging is asynchronous, decoupling applications by separating sending and receiving data.
+RabbitMQ is used to send queued messages between server components.  The advantage of a queue over a WebSocket connection is the server application that writes a message to the queue can then go on about its task without having to wait for that message to be processed.
+
+**The following can be done by using RabbitMQ:**
+ * You may be thinking of data delivery, non-blocking operations or push notifications. Or you want to use publish / subscribe, asynchronous processing, or work queues. All these are patterns, and they form part of messaging.
+ * Logger Server reads messages from this queue and records each message in the database.  Logger Server can write selected activities to a watcher queue.
+ * Watcher Server reads messages from the watcher queue and determines whether notifications are in order.  When a notification is warranted, Watcher Server writes the notification into the notify queue.
+ * Notify Server reads messages from the notify queue and determines if and how to send notifications to users.  This may involve writing notifications to the com queue for push notifications to connected clients.
+ * Com Server reads messages from the com queue and pushes real-time notifications to connected clients.
